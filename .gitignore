@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+
+# npm
+package-lock.json
+
+# MacOS
+.DS_Store
+
+# Android/IOS build files
+android/
+ios/
+.idea/
